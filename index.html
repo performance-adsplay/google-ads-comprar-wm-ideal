@@ -132,8 +132,8 @@ p{margin:0}
 
 /* ---------- Matrix (signature element) ---------- */
 .matrix-scroll{overflow-x:auto;margin:0 -4px;padding:0 4px 4px}
-.matrix{display:grid;min-width:960px;
-  grid-template-columns:240px repeat(5,minmax(0,1fr));gap:6px}
+.matrix{display:grid;min-width:1060px;
+  grid-template-columns:210px repeat(6,minmax(0,1fr));gap:6px}
 .colhead{padding:14px 14px 12px;border-top:3px solid var(--text)}
 .colhead h3{font-size:15px;margin:0}
 .colhead p{font-size:12.5px;color:var(--mute);margin-top:4px;line-height:1.4}
@@ -173,7 +173,7 @@ p{margin:0}
 .rowlabel{padding:16px;background:var(--soft);border-radius:2px;display:flex;flex-direction:column;justify-content:center}
 .rowlabel b{font-weight:700;font-size:16px}
 .rowlabel span{font-size:12px;color:var(--mute);margin-top:2px}
-.span4{grid-column:span 4} .span3{grid-column:span 3}
+.span5{grid-column:span 5} .span4{grid-column:span 4} .span3{grid-column:span 3}
 .legend{display:flex;flex-wrap:wrap;gap:10px 32px;align-items:center;margin-top:22px;font-size:14px}
 .legend .count{display:flex;align-items:baseline;gap:8px}
 .legend .count b{font-weight:800;font-size:34px;line-height:1}
@@ -209,7 +209,7 @@ p{margin:0}
 .axis::before{content:"";order:1;flex:1;height:2px;background:linear-gradient(90deg,var(--text),var(--line))}
 .axis span:last-child{order:2}
 .spectrum-scroll{overflow-x:auto}
-.spectrum{display:grid;grid-template-columns:repeat(5,minmax(180px,1fr));gap:6px;min-width:940px}
+.spectrum{display:grid;grid-template-columns:repeat(6,minmax(170px,1fr));gap:6px;min-width:1080px}
 .fam{border-top:3px solid var(--tc);padding:16px 14px 18px;background:var(--soft);border-radius:0 0 2px 2px;display:flex;flex-direction:column;gap:12px}
 .fam h3{margin:0;font-size:16px}
 .meter{display:flex;gap:3px}
@@ -294,21 +294,21 @@ html{scroll-padding-top:calc(56px + env(safe-area-inset-top,0px))}
 .t-root b{display:block;font-size:16px}
 .t-root span{font-size:13px;opacity:.8}
 .t-root::after{content:"";position:absolute;left:50%;top:100%;height:24px;border-left:1.5px solid var(--ln)}
-.t-branches{display:grid;grid-template-columns:4fr 2fr 2fr 1.15fr;margin-top:24px}
-.t-br{position:relative;padding:24px 6px 0}
+.t-branches{display:grid;grid-template-columns:6.4fr 2fr 2fr 1.1fr;margin-top:24px}
+.t-br{position:relative;padding:24px 3px 0}
 .t-br::before{content:"";position:absolute;top:0;left:50%;height:24px;border-left:1.5px solid var(--ln)}
 .t-br::after{content:"";position:absolute;top:0;left:0;right:0;border-top:1.5px solid var(--ln)}
 .t-br:first-child::after{left:50%} .t-br:last-child::after{right:50%}
 .t-bh{width:max-content;max-width:100%;margin:0 auto;padding:10px 20px;border:2px solid var(--tc);background:var(--soft);border-radius:3px;font-weight:700;font-size:15px;position:relative}
 .t-bh::after{content:"";position:absolute;left:50%;top:100%;height:22px;border-left:1.5px solid var(--ln)}
 .t-leaves{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));margin-top:22px}
-.t-lf{position:relative;padding:22px 4px 0}
+.t-lf{position:relative;padding:22px 2px 0}
 .t-lf::before{content:"";position:absolute;top:0;left:50%;height:22px;border-left:1.5px solid var(--ln)}
 .t-lf::after{content:"";position:absolute;top:0;left:0;right:0;border-top:1.5px solid var(--ln)}
 .t-lf:first-child::after{left:50%} .t-lf:last-child::after{right:50%}
 .t-lf:only-child::after{display:none}
-.t-card{border:1px solid var(--line);border-radius:3px;padding:12px 10px;text-align:center;background:var(--paper);height:100%}
-.t-card b{display:block;font-size:14px;line-height:1.25}
+.t-card{border:1px solid var(--line);border-radius:3px;padding:12px 6px;text-align:center;background:var(--paper);height:100%}
+.t-card b{display:block;font-size:13px;line-height:1.25}
 .t-card span{display:block;font-size:12px;color:var(--mute);margin-top:2px;line-height:1.3}
 .t-card ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
 .t-card li{white-space:nowrap;font-size:12.5px;font-weight:700;padding:4px 6px;border-radius:2px;background:var(--t1-bg);color:var(--t1)}
@@ -349,9 +349,10 @@ html{scroll-padding-top:calc(56px + env(safe-area-inset-top,0px))}
   .t-bh{margin:0;border:0;background:none;padding:0 0 8px;font-size:16px}
   .t-leaves{grid-template-columns:1fr 1fr;gap:8px;margin-top:0}
   .t-lf{padding:0}
-  .t-card{text-align:left}
+  .t-card{text-align:left;padding:12px 10px}
 }
 @media (max-width:420px){ .t-leaves{grid-template-columns:1fr} }
+@media (min-width:901px) and (max-width:1100px){.t-card{padding:10px 3px}.t-card b{font-size:11.5px}.t-card span{font-size:10.5px}.t-card li{font-size:11px;padding:4px 2px}}
 
 /* ---------- Comparison ---------- */
 .cmp{width:100%;border-collapse:collapse;font-size:14.5px}
@@ -503,7 +504,7 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
   <div class="wrap">
     <div class="brandbar">
       <span class="logo">CALIBER<span>3135</span></span><i></i>
-      <span>Proposta de estrutura de Google Ads, versão 1.0</span>
+      <span>Proposta de estrutura de Google Ads, versão 1.1</span>
     </div>
     <div class="hero-grid">
     <div class="hero-copy">
@@ -520,7 +521,7 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
     </figure>
     </div>
     <dl class="meta">
-      <div><dt>Versão</dt><dd>v1.0, 13/10/2026</dd></div>
+      <div><dt>Versão</dt><dd>v1.1, 26/11/2026 (atualiza a v1.0, de 13/10)</dd></div>
       <div><dt>Público</dt><dd>Liderança Webmotors</dd></div>
       <div><dt>Autoria</dt><dd>Time de auditoria e diagnóstico, Caliber 3135</dd></div>
     </dl>
@@ -571,25 +572,27 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
       <a class="src" href="https://miro.com/app/board/uXjVEaCvPwA=/?moveToWidget=3458764685135360406" target="_blank" rel="noopener">Ver board no Miro<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr">(abre em nova aba)</span></a></div>
 
       <div id="pan-t" role="tabpanel" aria-labelledby="tab-t">
-        <div class="tree2" role="group" aria-label="Árvore: conta unificada, formatos e as 16 campanhas numeradas">
+        <div class="tree2" role="group" aria-label="Árvore: conta unificada, formatos e as 22 campanhas numeradas">
           <div class="t-root"><b>Conta unificada</b><span>Comprar + Expansão</span></div>
           <div class="t-branches">
-            <div class="t-br" style="--tc:var(--t1);--n:4"><div class="t-bh">Search</div><div class="t-leaves">
+            <div class="t-br" style="--tc:var(--t1);--n:6"><div class="t-bh">Search</div><div class="t-leaves">
               <div class="t-lf"><div class="t-card"><b>Institucional</b><span>Marca Webmotors</span><ul><li class="tmp">#1 · Teste</li></ul></div></div>
-              <div class="t-lf"><div class="t-card"><b>Modelos</b><span>Montadora + modelo</span><ul><li class="">#2 · T1</li><li class="">#3 · T2</li></ul></div></div>
+              <div class="t-lf"><div class="t-card"><b>Modelos</b><span>Modelo (marca + modelo)</span><ul><li class="">#2 · T1</li><li class="">#3 · T2</li></ul></div></div>
               <div class="t-lf"><div class="t-card"><b>Categoria</b><span>Finalidade e elétricos</span><ul><li class="">#4 · T1</li><li class="">#5 · T2</li><li class="">#6 · T3</li></ul></div></div>
-              <div class="t-lf"><div class="t-card"><b>Genérica</b><span>AI Max + page feed</span><ul><li class="">#7 · T1</li><li class="">#8 · T2</li><li class="">#9 · T3</li></ul></div></div>
+              <div class="t-lf"><div class="t-card"><b>Genérica</b><span>AI Max, sem expansão de URL até o page feed</span><ul><li class="">#7 · T1</li><li class="">#8 · T2</li><li class="">#9 · T3</li></ul></div></div>
+              <div class="t-lf"><div class="t-card"><b>Faixa de preço 1</b><span>Baratos</span><ul><li class="">#17 · T1</li><li class="">#18 · T2</li><li class="">#19 · T3</li></ul></div></div>
+              <div class="t-lf"><div class="t-card"><b>Faixa de preço 2</b><span>Intermediária e premium</span><ul><li class="">#20 · T1</li><li class="">#21 · T2</li><li class="">#22 · T3</li></ul></div></div>
             </div></div>
             <div class="t-br" style="--tc:var(--t2);--n:2"><div class="t-bh">PMax</div><div class="t-leaves">
               <div class="t-lf"><div class="t-card"><b>PMax por tier</b><span>Usados e Zero km</span><ul><li class="pm">#10 · T1</li><li class="pm">#11 · T2</li><li class="pm">#12 · T3</li></ul></div></div>
               <div class="t-lf"><div class="t-card"><b>Com e sem feed</b><span>Controle: #10</span><ul><li class="tmp">#13 · Teste</li></ul></div></div>
             </div></div>
             <div class="t-br" style="--tc:var(--t3);--n:2"><div class="t-bh">Demand Gen e Vídeo</div><div class="t-leaves">
-              <div class="t-lf"><div class="t-card"><b>Always-on</b><span>Topo e remarketing</span><ul><li class="dg">#14 · Nacional</li></ul></div></div>
+              <div class="t-lf"><div class="t-card"><b>Always-on</b><span>Nacional, topo e remarketing</span><ul><li class="dg">#14</li></ul></div></div>
               <div class="t-lf"><div class="t-card"><b>Brand test</b><span>Search Lift, roda com #1</span><ul><li class="tmp">#15 · Teste</li></ul></div></div>
             </div></div>
             <div class="t-br" style="--tc:var(--temp);--n:1"><div class="t-bh">Sazonal</div><div class="t-leaves">
-              <div class="t-lf"><div class="t-card"><b>Feirão e Black Friday</b><span>Search, PMax e Vídeo</span><ul><li class="tmp">#16 · Nacional</li></ul></div></div>
+              <div class="t-lf"><div class="t-card"><b>Feirão e Black Friday</b><span>Nacional: Search, PMax e Vídeo</span><ul><li class="tmp">#16</li></ul></div></div>
             </div></div>
           </div>
         </div>
@@ -599,9 +602,10 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
       <div class="matrix-scroll" role="region" aria-label="Matriz de campanhas por intenção e tier" tabindex="0">
         <div class="matrix">
           <div class="corner">Tier e desempenho histórico</div>
-          <div class="colhead search"><h3>Search · Modelos</h3><p>Montadora + modelo, exata e frase, sem AI Max</p></div>
+          <div class="colhead search"><h3>Search · Modelos</h3><p>Modelo (marca + modelo), exata e frase, sem AI Max</p></div>
           <div class="colhead search"><h3>Search · Categoria</h3><p>Finalidade e elétricos, exata e frase, sem AI Max</p></div>
-          <div class="colhead search"><h3>Search · Genérica</h3><p>AI Max controlado por page feed e exclusões de URL</p></div>
+          <div class="colhead search"><h3>Search · Faixas de preço</h3><p>Faixa declarada na busca, exata e frase, sem AI Max</p></div>
+          <div class="colhead search"><h3>Search · Genérica</h3><p>AI Max, expansão de URL desligada até o page feed</p></div>
           <div class="colhead pmax"><h3>PMax</h3><p>Usados e Zero km como asset groups, sinal de público obrigatório</p></div>
           <div class="colhead dg"><h3>Demand Gen</h3><p>Always-on, prospecção e remarketing</p></div>
 
@@ -610,10 +614,12 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
             <div class="name"><b>T1</b><span>SP</span></div>
             <div class="bar"><i style="--w:59%"></i></div>
             <dl><dt>Verba</dt><dt>Conv.</dt><dt>CPA</dt><dd>59%</dd><dd>47%</dd><dd>R$ 17,52</dd></dl>
+            <p class="small muted" style="margin:10px 0 0;font-size:12px">Exclui os 6 estados do T2</p>
           </div>
-          <div class="cell on t1"><span class="id">#2</span><span class="lbl">Lista curada Classe A</span></div>
-          <div class="cell on t1"><span class="id">#4</span><span class="lbl">Uber e apps, 7 lugares, elétricos</span></div>
-          <div class="cell on t1"><span class="id">#7</span><span class="lbl">Expansão de URL desligada</span></div>
+          <div class="cell on t1"><span class="id">#2</span><span class="lbl">38 modelos, em duas ondas</span></div>
+          <div class="cell on t1"><span class="id">#4</span><span class="lbl">Aplicativo, 7 lugares, elétricos e híbridos</span></div>
+          <div class="cell on t1"><span class="id">#17 · #20</span><span class="lbl">Baratos e intermediária</span></div>
+          <div class="cell on t1"><span class="id">#7</span><span class="lbl">Expansão de URL desligada até o page feed</span></div>
           <div class="cell split t1">
             <div class="p" style="background:var(--t2-bg)"><span class="id" style="color:var(--t2)">#10</span><span class="lbl">Controle</span></div>
             <div class="tp"><span class="id">#13</span><span class="lbl">Teste com feed</span></div>
@@ -625,10 +631,12 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
             <div class="name"><b>T2</b><span>PR, RJ, MG, SC, RS, DF</span></div>
             <div class="bar"><i style="--w:34%;--d:.12s"></i></div>
             <dl><dt>Verba</dt><dt>Conv.</dt><dt>CPA</dt><dd>34%</dd><dd>42%</dd><dd>R$ 11,32</dd></dl>
+            <p class="small muted" style="margin:10px 0 0;font-size:12px">Exclui SP</p>
           </div>
-          <div class="cell on t1"><span class="id">#3</span><span class="lbl">Lista curada Classe A</span></div>
+          <div class="cell on t1"><span class="id">#3</span><span class="lbl">38 modelos, em duas ondas</span></div>
           <div class="cell on t1"><span class="id">#5</span><span class="lbl">Classe B da curva</span></div>
-          <div class="cell on t1"><span class="id">#8</span><span class="lbl">Expansão de URL desligada no aprendizado</span></div>
+          <div class="cell on t1"><span class="id">#18 · #21</span><span class="lbl">Baratos e intermediária</span></div>
+          <div class="cell on t1"><span class="id">#8</span><span class="lbl">Expansão de URL desligada até o page feed</span></div>
           <div class="cell on t2"><span class="id">#11</span><span class="lbl">Uma PMax por tier</span></div>
           <div class="cell off" aria-hidden="true"></div>
 
@@ -637,39 +645,41 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
             <div class="name"><b>T3</b><span>GO, BA, CE + 17 estados</span></div>
             <div class="bar"><i style="--w:7%;--d:.24s"></i></div>
             <dl><dt>Verba</dt><dt>Conv.</dt><dt>CPA</dt><dd>7%</dd><dd>11%</dd><dd>R$ 9,23</dd></dl>
+            <p class="small muted" style="margin:10px 0 0;font-size:12px">Exclui os 7 estados de T1 e T2</p>
           </div>
           <div class="cell off"><span class="lbl">Volume por modelo baixo; Genérica cobre</span></div>
           <div class="cell on t1"><span class="id">#6</span><span class="lbl">Classe B da curva</span></div>
-          <div class="cell on t1"><span class="id">#9</span><span class="lbl">Expansão de URL ligada</span></div>
+          <div class="cell on t1"><span class="id">#19 · #22</span><span class="lbl">Baratos e intermediária</span></div>
+          <div class="cell on t1"><span class="id">#9</span><span class="lbl">Expansão de URL desligada até o page feed</span></div>
           <div class="cell on t2"><span class="id">#12</span><span class="lbl">Uma PMax por tier</span></div>
           <div class="cell off" aria-hidden="true"></div>
 
           <!-- Nacional -->
           <div class="rowlabel"><b>Nacional</b><span>Camada leve o ano todo, pico sazonal</span></div>
-          <div class="cell temp span4"><span class="id">#16 Feirão e Black Friday</span><span class="lbl">Sazonal em Search, PMax e Vídeo</span></div>
+          <div class="cell temp span5"><span class="id">#16 Feirão e Black Friday</span><span class="lbl">Sazonal em Search, PMax e Vídeo</span></div>
           <div class="cell on t3"><span class="id" style="color:var(--t3)">#14</span><span class="lbl">Always-on nacional</span></div>
 
           <!-- Teste -->
           <div class="rowlabel"><b>Praças do teste</b><span>Incrementalidade de marca, com grupo de controle</span></div>
-          <div class="cell temp span3"><span class="id">#1 Institucional</span><span class="lbl">Marca Webmotors só nas praças do brand test. Sem campanha always-on de marca</span></div>
+          <div class="cell temp span4"><span class="id">#1 Institucional</span><span class="lbl">Marca Webmotors só nas praças do brand test. Sem campanha always-on de marca</span></div>
           <div class="cell off" aria-hidden="true"></div>
           <div class="cell temp"><span class="id">#15</span><span class="lbl">Search Lift</span></div>
         </div>
       </div>
       <div class="matrix-m">
-<div class="mcard t1"><div class="mh"><b>T1</b><span>SP</span></div><dl><div><dt>Verba</dt><dd>59%</dd></div><div><dt>Conv.</dt><dd>47%</dd></div><div><dt>CPA</dt><dd>R$ 17,52</dd></div></dl><ul><li><span>Modelos</span><b class="">#2</b></li><li><span>Categoria</span><b class="">#4</b></li><li><span>Genérica</span><b class="">#7</b></li><li><span>PMax</span><b class="pm">#10 + #13 teste</b></li></ul></div><div class="mcard t2"><div class="mh"><b>T2</b><span>PR, RJ, MG, SC, RS, DF</span></div><dl><div><dt>Verba</dt><dd>34%</dd></div><div><dt>Conv.</dt><dd>42%</dd></div><div><dt>CPA</dt><dd>R$ 11,32</dd></div></dl><ul><li><span>Modelos</span><b class="">#3</b></li><li><span>Categoria</span><b class="">#5</b></li><li><span>Genérica</span><b class="">#8</b></li><li><span>PMax</span><b class="pm">#11</b></li></ul></div><div class="mcard t3"><div class="mh"><b>T3</b><span>GO, BA, CE + 17 estados</span></div><dl><div><dt>Verba</dt><dd>7%</dd></div><div><dt>Conv.</dt><dd>11%</dd></div><div><dt>CPA</dt><dd>R$ 9,23</dd></div></dl><ul><li><span>Modelos</span><b class="off">Genérica cobre</b></li><li><span>Categoria</span><b class="">#6</b></li><li><span>Genérica</span><b class="">#9</b></li><li><span>PMax</span><b class="pm">#12</b></li></ul></div><div class="mcard nat"><div class="mh"><b>Nacional e testes</b></div><ul><li><span>Demand Gen always-on</span><b class="dg">#14</b></li><li><span>Feirão e Black Friday</span><b class="tmp">#16</b></li><li><span>Institucional, praças do teste</span><b class="tmp">#1</b></li><li><span>Search Lift, praças do teste</span><b class="tmp">#15</b></li></ul></div>
+<div class="mcard t1"><div class="mh"><b>T1</b><span>SP · exclui os 6 estados do T2</span></div><dl><div><dt>Verba</dt><dd>59%</dd></div><div><dt>Conv.</dt><dd>47%</dd></div><div><dt>CPA</dt><dd>R$ 17,52</dd></div></dl><ul><li><span>Modelos</span><b class="">#2</b></li><li><span>Categoria</span><b class="">#4</b></li><li><span>Faixas de preço</span><b class="">#17 + #20</b></li><li><span>Genérica</span><b class="">#7</b></li><li><span>PMax</span><b class="pm">#10 + #13 teste</b></li></ul></div><div class="mcard t2"><div class="mh"><b>T2</b><span>PR, RJ, MG, SC, RS, DF · exclui SP</span></div><dl><div><dt>Verba</dt><dd>34%</dd></div><div><dt>Conv.</dt><dd>42%</dd></div><div><dt>CPA</dt><dd>R$ 11,32</dd></div></dl><ul><li><span>Modelos</span><b class="">#3</b></li><li><span>Categoria</span><b class="">#5</b></li><li><span>Faixas de preço</span><b class="">#18 + #21</b></li><li><span>Genérica</span><b class="">#8</b></li><li><span>PMax</span><b class="pm">#11</b></li></ul></div><div class="mcard t3"><div class="mh"><b>T3</b><span>GO, BA, CE + 17 estados · exclui os 7 estados de T1 e T2</span></div><dl><div><dt>Verba</dt><dd>7%</dd></div><div><dt>Conv.</dt><dd>11%</dd></div><div><dt>CPA</dt><dd>R$ 9,23</dd></div></dl><ul><li><span>Modelos</span><b class="off">Genérica cobre</b></li><li><span>Categoria</span><b class="">#6</b></li><li><span>Faixas de preço</span><b class="">#19 + #22</b></li><li><span>Genérica</span><b class="">#9</b></li><li><span>PMax</span><b class="pm">#12</b></li></ul></div><div class="mcard nat"><div class="mh"><b>Nacional e testes</b></div><ul><li><span>Demand Gen always-on</span><b class="dg">#14</b></li><li><span>Feirão e Black Friday</span><b class="tmp">#16</b></li><li><span>Institucional, praças do teste</span><b class="tmp">#1</b></li><li><span>Search Lift, praças do teste</span><b class="tmp">#15</b></li></ul></div>
       </div>
       </div>
 
       <div class="legend">
-        <div class="count"><b>12</b> permanentes</div>
+        <div class="count"><b>18</b> permanentes</div>
         <div class="count tmp"><b>4</b> temporárias</div>
-        <div class="count all"><b>16</b> no pico, com tudo no ar</div>
+        <div class="count all"><b>22</b> no pico, com tudo no ar</div>
         <span class="spacer"></span>
         <span class="sw"><i></i>Permanente</span>
         <span class="sw"><i class="d"></i>Teste ou sazonal</span>
       </div>
-      <p class="small muted" style="margin-top:14px">Verba, conversões e CPA: Search + PMax, 01/01 a 31/08/2026, total de R$ 21,1 mi e 1,51 mi de conversões. Numeração conforme o board de estrutura.</p>
+      <p class="small muted" style="margin-top:14px">Verba, conversões e CPA: Search + PMax, 01/01 a 31/08/2026, total de R$ 21,1 mi e 1,51 mi de conversões. Numeração conforme o board Fluxo Comprar V3, com as faixas de preço em #17 a #22.</p>
       <div class="notes" style="margin-top:28px">
         <div><h3>Ponto de atenção no T2</h3><p class="small" style="font-size:14.5px">Bloco monitorado por share de verba por estado. Se o algoritmo asfixiar as praças mais caras, como DF, o cluster é dividido em dois depois da veiculação.</p></div>
         <div><h3>Ponto de atenção no T3</h3><p class="small" style="font-size:14.5px">GO, BA e CE puxam o CPA para baixo e somam 79% das conversões do tier. Monitorar se a cauda perde entrega.</p></div>
@@ -687,29 +697,48 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
         <div class="fam c-search">
           <h3>Search · Modelos</h3>
           <div class="mrow"><span class="mlab">Controle 5/5</span><div class="meter" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></div></div>
-          <dl class="kv"><dt>Correspondência</dt><dd>Exata e frase, sem AI Max</dd><dt>Controle vem de</dt><dd>Lista curada Classe A</dd></dl>
-          <p class="grp">Um ad group por modelo</p>
-          <div class="chips"><span>Corolla</span><span>HB20</span><span>Creta</span><span>Onix</span><span>Gol</span><span>T-Cross</span><span>Civic</span><span>City</span><span>Compass</span><span>Renegade</span><span>Strada</span><span>Toro</span><span>Argo</span><span>Ranger</span><span class="more">demais Classe A</span></div>
+          <dl class="kv"><dt>Correspondência</dt><dd>Exata e frase, sem AI Max</dd><dt>Controle vem de</dt><dd>Lista de 38 modelos, igual em T1 e T2</dd></dl>
+          <p class="grp">Um ad group por modelo · 1ª onda, 25 modelos</p>
+          <div class="chips"><span>Corolla</span><span>HB20</span><span>Creta</span><span>Onix</span><span>Gol</span><span>T-Cross</span><span>Civic</span><span>City</span><span>Compass</span><span>Renegade</span><span>Strada</span><span>Toro</span><span>Argo</span><span>Ranger</span><span>Fit</span><span>Versa</span><span>Etios</span><span>i30</span><span>Duster</span><span>Nivus</span><span>Kicks</span><span>Mobi</span><span>Cronos</span><span>Kwid</span><span>Corolla Cross</span></div>
+          <p class="grp">2ª onda, 13 modelos</p>
+          <div class="chips"><span>Virtus</span><span>HR-V</span><span>Yaris</span><span>March</span><span>ix35</span><span>Sandero</span><span>Voyage</span><span>Hilux</span><span>Tiggo 2</span><span>Prisma</span><span>Sentra</span><span>Cerato</span><span>Pulse</span></div>
+          <p class="grp">Regra</p>
+          <div class="chips"><span>Sem grupos de montadora</span></div>
         </div>
         <div class="fam c-search">
           <h3>Search · Categoria</h3>
           <div class="mrow"><span class="mlab">Controle 4/5</span><div class="meter" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></div></div>
           <dl class="kv"><dt>Correspondência</dt><dd>Exata e frase, sem AI Max</dd><dt>Controle vem de</dt><dd>Negativação cruzada com Modelos</dd></dl>
           <p class="grp">Finalidade</p>
-          <div class="chips"><span>Uber e aplicativos</span><span>7 lugares</span></div>
+          <div class="chips"><span>Aplicativo</span><span>7 lugares</span></div>
           <p class="grp">Elétricos e híbridos</p>
-          <div class="chips"><span>BYD</span><span>GWM</span><span>Toyota</span><span>Honda</span><span>Chery</span></div>
+          <div class="chips"><span>Elétricos</span><span>Híbridos</span><span>BYD</span><span>GWM</span><span>Toyota híbridos</span><span>Honda híbridos</span><span>Chery híbridos</span></div>
+          <p class="grp">Regra</p>
+          <div class="chips"><span>Busca de BYD e GWM só no grupo da marca</span></div>
+        </div>
+        <div class="fam c-search">
+          <h3>Search · Faixas</h3>
+          <div class="mrow"><span class="mlab">Controle 4/5</span><div class="meter" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></div></div>
+          <dl class="kv"><dt>Correspondência</dt><dd>Exata e frase, sem AI Max</dd><dt>Controle vem de</dt><dd>Faixa de preço declarada na busca</dd></dl>
+          <p class="grp">Faixa 1 · Baratos</p>
+          <div class="chips"><span>Até R$ 20 mil</span><span>Até R$ 35 mil</span><span>Econômicos e populares</span></div>
+          <p class="grp">Faixa 2 · Intermediária</p>
+          <div class="chips"><span>R$ 40 a 50 mil</span><span>R$ 60 a 90 mil</span><span>R$ 100 a 120 mil</span><span>Premium R$ 150 mil</span><span>Premium R$ 200 mil</span><span>Premium R$ 250 a 300 mil</span></div>
+          <p class="grp">Regra</p>
+          <div class="chips"><span>Preço + câmbio automático fica no grupo Câmbio automático da Genérica</span><span>Páginas com filtro de preço</span></div>
         </div>
         <div class="fam c-search">
           <h3>Search · Genérica</h3>
           <div class="mrow"><span class="mlab">Controle 3/5</span><div class="meter" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></div></div>
-          <dl class="kv"><dt>Correspondência</dt><dd>Ampla com AI Max</dd><dt>Controle vem de</dt><dd>Page feed e exclusões de URL</dd></dl>
+          <dl class="kv"><dt>Correspondência</dt><dd>Ampla com AI Max</dd><dt>Controle vem de</dt><dd>Negativas em cascata; expansão de URL desligada até o page feed</dd></dl>
           <p class="grp">Transacional</p>
           <div class="chips"><span>carro usado</span><span>comprar carro seminovo</span></div>
           <p class="grp">Carroceria</p>
           <div class="chips"><span>Sedã</span><span>SUV</span><span>Hatch</span><span>Picape</span><span>Perua/SW</span><span>Van</span></div>
-          <p class="grp">Faixa de preço</p>
-          <div class="chips"><span>R$ 15 mil a R$ 300 mil, por breakpoint do site</span></div>
+          <p class="grp">Outros grupos</p>
+          <div class="chips"><span>Zero km</span><span>Câmbio automático</span></div>
+          <p class="grp">Negativas em cascata</p>
+          <div class="chips"><span>Marca</span><span>Modelos (T1 e T2)</span><span>Categoria</span><span>Faixa de preço</span></div>
           <p class="grp">Regra</p>
           <div class="chips"><span>Anúncios sem título fixado</span></div>
         </div>
@@ -718,7 +747,7 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
           <div class="mrow"><span class="mlab">Controle 2/5</span><div class="meter" aria-hidden="true"><i class="f"></i><i class="f"></i><i></i><i></i><i></i></div></div>
           <dl class="kv"><dt>Escopo</dt><dd>Uma por tier</dd><dt>Controle vem de</dt><dd>Sinal de público e exclusões</dd></dl>
           <p class="grp">Asset groups</p>
-          <div class="chips"><span>Usados</span><span>Zero km</span><span class="tmp">Carroceria, teste só no T1</span></div>
+          <div class="chips"><span>Usados</span><span>Zero km</span></div>
           <p class="grp">Sinais</p>
           <div class="chips"><span>Listas CDP</span><span>In-market</span><span>Concorrentes</span></div>
         </div>
@@ -733,7 +762,7 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
         </div>
       </div>
       </div>
-      <p class="srcnote">Fonte: board Fluxo Comprar V3, detalhamento por formato. <a class="src" href="https://miro.com/app/board/uXjVEaCvPwA=/?moveToWidget=3458764685023952299" target="_blank" rel="noopener">Abrir detalhamento no Miro<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr">(abre em nova aba)</span></a></p>
+      <p class="srcnote">Fonte: board Fluxo Comprar V3, detalhamento por formato, atualizado com as builds de Search v14 e de PMax e Demand Gen v13. <a class="src" href="https://miro.com/app/board/uXjVEaCvPwA=/?moveToWidget=3458764685023952299" target="_blank" rel="noopener">Abrir detalhamento no Miro<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr">(abre em nova aba)</span></a></p>
     </div>
   </section>
 
@@ -760,9 +789,9 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
         <div>
           <h3>Page feed e expansão de URL por tier</h3>
           <div class="feed">
-            <div class="feed-row t1"><b class="tn">T1</b><p>Expansão desligada<small>Inclusão por label no ad group; protege a meta e os títulos fixados</small></p><span class="sw2" role="img" aria-label="Desligada"></span></div>
-            <div class="feed-row t2"><b class="tn">T2</b><p>Desligada no aprendizado<small>Expansão testada depois, em experimento</small></p><span class="sw2 half" role="img" aria-label="Em teste depois"></span></div>
-            <div class="feed-row t3"><b class="tn">T3</b><p>Ligada desde o início<small>Com exclusões de URL</small></p><span class="sw2 on" role="img" aria-label="Ligada"></span></div>
+            <div class="feed-row t1"><b class="tn">T1</b><p>Expansão desligada até o page feed<small>Ainda não há page feed e nenhum anúncio tem título fixado</small></p><span class="sw2" role="img" aria-label="Desligada"></span></div>
+            <div class="feed-row t2"><b class="tn">T2</b><p>Expansão desligada até o page feed<small>Mesma regra nos três tiers</small></p><span class="sw2" role="img" aria-label="Desligada"></span></div>
+            <div class="feed-row t3"><b class="tn">T3</b><p>Expansão desligada até o page feed<small>Mesma regra, inclusive na Genérica do T3</small></p><span class="sw2" role="img" aria-label="Desligada"></span></div>
           </div>
           <div class="feed-meta">
             <div><h4>Entra no feed</h4><p>Só URLs de vitrine com estoque ativo. Labels por tier, classe e condição: <span class="code">t1</span>, <span class="code">classe_a</span>, <span class="code">zero_km</span></p></div>
@@ -771,7 +800,7 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
           <div class="deadline"><b>Fev/2027</b><span>O DSA migra para AI Max. Configurar antes evita a migração com as opções padrão, mais abertas.</span></div>
         </div>
       </div>
-      <p class="srcnote">Fonte: board Fluxo Comprar V3, racional da estrutura. <a class="src" href="https://miro.com/app/board/uXjVEaCvPwA=/?moveToWidget=3458764685135833453" target="_blank" rel="noopener">Abrir racional no Miro<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr">(abre em nova aba)</span></a></p>
+      <p class="srcnote">Fonte: board Fluxo Comprar V3, racional da estrutura; expansão de URL atualizada com as builds v14 e v13. <a class="src" href="https://miro.com/app/board/uXjVEaCvPwA=/?moveToWidget=3458764685135833453" target="_blank" rel="noopener">Abrir racional no Miro<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr">(abre em nova aba)</span></a></p>
     </div>
   </section>
 
@@ -783,11 +812,12 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
         <thead><tr><th>Tema</th><th>Hoje</th><th>Proposta</th></tr></thead>
         <tbody>
           <tr><td>Geografia</td><td>Território dividido entre as duas contas por exclusão recíproca</td><td>Três tiers por volume e CPA, com a geografia dentro de cada campanha</td></tr>
-          <tr><td>Search de modelos</td><td>Uma campanha só em SP, com 1.263 grupos configurados e 4,2% ativos</td><td>Modelos em T1 e T2, lista curada por volume e estoque, negativação cruzada com Categoria</td></tr>
-          <tr><td>Marcas e genéricas</td><td>Correspondência ampla, com casos de associação cruzada ("bmw" em grupos Honda e Chevrolet)</td><td>Categoria com controle por palavra-chave; Genérica com AI Max controlado por page feed</td></tr>
+          <tr><td>Search de modelos</td><td>Uma campanha só em SP, com 1.263 grupos configurados e 4,2% ativos</td><td>Modelos em T1 e T2 com 38 modelos em duas ondas (volume e estoque, histórico de conversão e Semrush), negativação cruzada com Categoria, Faixas e Genérica</td></tr>
+          <tr><td>Marcas e genéricas</td><td>Correspondência ampla, com casos de associação cruzada ("bmw" em grupos Honda e Chevrolet)</td><td>Categoria com controle por palavra-chave e busca de BYD e GWM só no grupo da marca; Faixas de preço em campanha própria; Genérica com AI Max e expansão de URL desligada até o page feed</td></tr>
           <tr><td>Marca Webmotors</td><td>Captada por correspondência ampla e AI Max</td><td>Excluída de Genérica e PMax; Institucional só como teste de incrementalidade</td></tr>
           <tr><td>PMax</td><td>Duas campanhas no mesmo leilão com o mesmo asset group, sem sinal de público</td><td>Uma por tier, asset groups de Usados e Zero km, sinal de público obrigatório</td></tr>
-          <tr><td>Governança de Search</td><td>DSA em inglês; Rede de Display ativa, com CPA 32% acima de Search</td><td>Idioma PT-BR e Search sem rede de Display</td></tr>
+          <tr><td>Governança de Search</td><td>DSA em inglês; Rede de Display ativa, com CPA 32% acima de Search</td><td>Idioma PT-BR; Search sem rede de Display e com Search Partners ligado</td></tr>
+          <tr><td>Geografia e rastreamento</td><td class="muted">—</td><td>Segmentação por presença no local, com exclusão em cascata nas campanhas de Search (T1 exclui os estados do T2, T2 exclui SP, T3 exclui os 7 estados); na PMax, só a T3 exclui os estados de T1 e T2. Nomes padronizados (search_comprar_&lt;camada&gt;_tX, pmax_comprar_tX, demandgen_comprar_nacional) e rastreamento por UTM no sufixo de URL final, no nível da campanha, sem idcmp</td></tr>
         </tbody>
       </table>
     </div>
@@ -853,6 +883,8 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
             <li><b>Validar a timeline de metas e lance</b><span>Fases 0 e 1 no piloto, 2 a 4 após o pico sazonal.</span></li>
             <li><b>Definir papéis na nova estrutura</b><span>Quem responde pela implementação e pela operação do Google Ads no dia a dia.</span></li>
             <li><b>Validar o uso do GA4</b><span>Propriedades VMotors - GA4 e webmotors.com.br - GA4 já vinculadas. Avaliar para atribuição, audiências e outros ganhos.</span></li>
+            <li><b>Rodar o piloto no RS</b><span>Linha de base filtrada por localização, com RJ e DF como controle.</span></li>
+            <li><b>Replicar o Search no Microsoft Ads</b><span>Importação do Google; PMax e Demand Gen ficam fora desta fase.</span></li>
           </ol>
         </div>
         <div>
@@ -868,6 +900,10 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
             <li>Acesso ao Merchant Center e disponibilidade do feed</li>
             <li>Filtro de geolocalização das páginas</li>
             <li>Praças do brand test com baixa representatividade de marca</li>
+            <li>Validar as URLs de faixa de preço com estoque em anunciante=Loja</li>
+            <li>Definir qual ação de conversão é o critério de sucesso</li>
+            <li>Confirmar quais ações a meta lead_pj_carro do Microsoft Ads soma</li>
+            <li>Criar a lista de exclusão de marca da PMax, incluindo BYD e GWM</li>
           </ul>
         </div>
       </div>
@@ -885,8 +921,8 @@ try{if(sessionStorage.getItem('fc-gate')==='1')document.documentElement.classLis
 
 <footer>
   <div class="wrap">
-    <p>Documento confidencial. Proibido o uso sem autorização prévia. Fontes: auditorias de conta WM | Comprar e WM | Expansão, corte em 31/08/2026; Financiar, termos filtrados por intenção de financiamento nas três contas, 01/06 a 31/08/2026.</p>
-    <span>Caliber 3135 · v1.0</span>
+    <p>Documento confidencial. Proibido o uso sem autorização prévia. Fontes: auditorias de conta WM | Comprar e WM | Expansão, corte em 31/08/2026; Financiar, termos filtrados por intenção de financiamento nas três contas, 01/06 a 31/08/2026. Estrutura atualizada com as builds de Search v14 e de PMax e Demand Gen v13.</p>
+    <span>Caliber 3135 · v1.1</span>
   </div>
 </footer>
 <script>
